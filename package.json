@@ -1,0 +1,26 @@
+{
+    "name": "VendingSite",
+    "version": "1.0.0",
+    "scripts": {
+        "dev": "webpack && webpack server --mode=development",
+        "build": "webpack"
+    },
+    "dependencies": {
+        "react": "^19.2.4",
+        "react-dom": "^19.2.4"
+    },
+    "devDependencies": {
+        "@babel/cli": "^7.28.6",
+        "@babel/core": "^7.29.0",
+        "@babel/preset-react": "7.28.5",
+        "babel-loader": "10.0.0",
+        "webpack": "^5.105.2",
+        "webpack-cli": "^6.0.1",
+        "webpack-dev-server": "^4.11.0"
+    },
+    "babel": {
+        "presets": [
+            "@babel/preset-react"
+        ]
+    }
+}

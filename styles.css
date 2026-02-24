@@ -1,0 +1,43 @@
+#h1main {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: blue;
+}
+
+.machinesList {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	flex-flow: row;
+	list-style: none;
+}
+
+.machineContainer {
+	width: 30px;
+	height: 25px;
+}
+
+.dateContainer {
+	height: 25px;
+}
+
+.productitem {
+	list-style: none;
+	align-items: center;
+}
+
+.mainMachinesList {
+	list-style: none;
+}
+
+.area {
+	display: flex;
+	justify-content: space-between;
+	align-items: column;
+	flex-flow: row;
+	margin-bottom: 1%;
+}
+textarea {
+	resize: none;
+}
